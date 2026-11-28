@@ -1,14 +1,17 @@
 ### Hi there 👋, my name is Oussama Lahrizi (aka Exiled)
-#### self taught software engineer (Cope)
-I am currently a student at 1337/42 Network who's obsessed with new tech stuff
+#### self taught software enthusiast (Cope)
+I am currently a student at 1337/42 Network who's obsessed with infra stuff 
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=0xspaanky&label=Profile%20views&color=0e75b6&style=flat" alt="Exiled Owly" /> </p>
 
 
-Skills: <br>
-⚛︎  React <br>
-📱 React Native <br>
-💻 JS / HTML / CSS <br>
+Skill issues: <br>
+nix
+opentofu
+ansible
+docker
+proxmox
+tmux
 
 
 </br>
