@@ -6,12 +6,12 @@ I am currently a student at 1337/42 Network who's obsessed with infra stuff
 
 
 Skill issues: <br>
-nix
-opentofu
-ansible
-docker
-proxmox
-tmux
+nix <br>
+opentofu <br>
+ansible <br>
+docker <br>
+proxmox <br>
+tmux <br>
 
 
 </br>
